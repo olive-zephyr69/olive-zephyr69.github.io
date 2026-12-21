@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51社区官网首页_本地生活互助平台_邻里交流与便民服务</title>
+<meta name="description" content="51社区官网首页——连接邻里的本地生活互助平台，提供社区资讯、便民服务、活动报名与二手置换，让社区生活更温暖便捷。">
+<meta name="keywords" content="51社区,51社区官网,社区资讯,邻里互助,便民服务,社区活动">
+<meta name="author" content="51社区">
+<link rel="canonical" href="https://www.51shequ.example/">
+<meta property="og:title" content="51社区官网首页">
+<meta property="og:description" content="连接邻里的本地生活互助平台，社区资讯、便民服务、活动报名与二手置换一站直达。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51社区",
+  "url": "https://www.51shequ.example/",
+  "description": "51社区是面向城市居民的本地生活互助平台，提供社区资讯、便民服务、活动报名与二手置换。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51社区",
+    "url": "https://www.51shequ.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51shequ.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f7a6c;
+  --brand-dark:#0a5a50;
+  --brand-light:#e3f4f1;
+  --accent:#e2792f;
+  --ink:#16262b;
+  --ink-soft:#4a6067;
+  --line:#d8e4e2;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,60,55,.08);
+  --shadow-hover:0 16px 40px rgba(15,60,55,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+section{padding:clamp(48px,7vw,92px) 0;}
+.section-head{max-width:760px;margin-bottom:clamp(28px,4vw,48px);}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-light);padding:.3em .9em;border-radius:999px;margin-bottom:14px;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.2rem);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;padding:.7em 1.5em;border-radius:999px;
+  font-weight:700;border:1px solid transparent;cursor:pointer;transition:.25s ease;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,122,108,.25);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--brand-dark);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-light);}
+:focus-visible{outline:3px solid rgba(226,121,47,.65);outline-offset:3px;border-radius:6px;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--brand-dark);}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand),#3aa695);font-size:.95rem;font-weight:800;letter-spacing:-.02em;
+}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.main-nav ul{display:flex;align-items:center;gap:.4rem;}
+.main-nav a{
+  display:block;padding:.5em .9em;border-radius:999px;font-size:.95rem;font-weight:600;color:var(--ink-soft);transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-dark);background:var(--brand-light);}
+.header-cta{display:flex;align-items:center;gap:.6rem;}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:clamp(40px,6vw,80px) 0 clamp(48px,6vw,84px);
+  background:
+    radial-gradient(circle at 88% 12%,rgba(15,122,108,.14),transparent 55%),
+    radial-gradient(circle at 8% 88%,rgba(226,121,47,.11),transparent 50%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,60px);align-items:center;}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);letter-spacing:-.01em;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:54ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;border-top:1px solid var(--line);padding-top:1.4rem;}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand-dark);}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:-6px;bottom:-14px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.86rem;font-weight:700;color:var(--brand-dark);
+}
+.hero-badge i{width:10px;height:10px;border-radius:50%;background:var(--accent);display:block;}
+
+/* ---------- Value cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(16px,2.2vw,26px);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfe0da;}
+.card-icon{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--brand-light);
+  color:var(--brand-dark);font-weight:800;font-size:1.05rem;margin-bottom:1rem;
+}
+.card h3{font-size:1.1rem;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0;}
+
+/* ---------- News / filter ---------- */
+.news-tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .5rem .45rem 1rem;flex:1 1 260px;max-width:420px;}
+.search-box input{border:none;outline:none;font-size:.95rem;flex:1;background:transparent;color:var(--ink);font-family:inherit;}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.4em 1.1em;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s;}
+.search-box button:hover{background:var(--brand-dark);}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em 1.05em;font-size:.88rem;
+  font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:clamp(16px,2.2vw,26px);}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease;
+}
+.news-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.news-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.news-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+.news-tag{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.06em;margin-bottom:.4rem;}
+.news-body h3{font-size:1.06rem;margin-bottom:.5rem;}
+.news-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem;}
+.news-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;border-top:1px dashed var(--line);padding-top:.85rem;font-size:.85rem;color:var(--ink-soft);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35em .85em;font-size:.82rem;font-weight:700;
+  color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.4em;transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn[aria-pressed="true"]{background:#fdeee1;border-color:var(--accent);color:#b85a17;}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+.empty-tip.show{display:block;}
+
+/* ---------- Services ---------- */
+.services{background:#fff;border-block:1px solid var(--line);}
+.service-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(16px,2.2vw,24px);}
+.service-item{background:var(--bg);border-radius:var(--radius);padding:1.5rem;border:1px solid transparent;transition:.25s;}
+.service-item:hover{border-color:#bfe0da;background:#fff;box-shadow:var(--shadow);}
+.service-item h3{font-size:1.02rem;display:flex;align-items:center;gap:.5rem;}
+.service-item .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto;}
+.service-item p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(16px,2.2vw,24px);counter-reset:step;}
+.step{position:relative;background:#fff;border-radius:var(--radius);padding:1.8rem 1.5rem 1.4rem;border:1px solid var(--line);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-18px;left:22px;background:var(--brand);color:#fff;font-weight:800;font-size:.85rem;
+  padding:.3em .8em;border-radius:999px;letter-spacing:.05em;
+}
+.step h3{font-size:1.02rem;margin-top:.4rem;}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- Featured story ---------- */
+.story{background:linear-gradient(180deg,#fff,#f2f8f7);}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.story img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.story h2{font-size:clamp(1.5rem,3vw,2.1rem);}
+.story p{color:var(--ink-soft);}
+.story-list{margin-top:1.2rem;display:grid;gap:.7rem;}
+.story-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink);}
+.story-list li::before{content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto;}
+
+/* ---------- Voices ---------- */
+.voices{background:#fff;border-top:1px solid var(--line);}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(16px,2.2vw,26px);}
+.voice{
+  background:var(--bg);border-radius:var(--radius);padding:1.6rem;border:1px solid var(--line);
+  display:flex;flex-direction:column;gap:1rem;transition:.25s;
+}
+.voice:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.voice p{font-size:.95rem;color:var(--ink);margin:0;}
+.voice-user{display:flex;align-items:center;gap:.75rem;margin-top:auto;}
+.voice-user img{width:46px;height:46px;border-radius:50%;object-fit:cover;}
+.voice-user b{display:block;font-size:.92rem;color:var(--brand-dark);}
+.voice-user span{font-size:.8rem;color:var(--ink-soft);}
+
+/* ---------- FAQ ---------- */
+.faq{background:var(--bg);}
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark);background:var(--brand-light);}
+.faq-q .arrow{width:22px;height:22px;flex:0 0 auto;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.75rem;transition:.25s;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- CTA / Footer ---------- */
+.cta-band{background:linear-gradient(135deg,var(--brand-dark),#14907f);color:#fff;}
+.cta-inner{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;}
+.cta-inner h2{color:#fff;font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.3rem;}
+.cta-inner p{color:rgba(255,255,255,.85);margin:0;max-width:52ch;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta-band .btn-primary:hover{background:var(--brand-light);}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.5);background:transparent;color:#fff;}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff;}
+.site-footer{background:#0e2723;color:#c8dcd8;padding:clamp(40px,5vw,64px) 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:clamp(20px,3vw,40px);}
+.site-footer h3{font-size:1rem;color:#fff;margin-bottom:1rem;}
+.site-footer p{font-size:.9rem;color:#9fbdb8;}
+.site-footer ul{display:grid;gap:.55rem;}
+.site-footer a{font-size:.9rem;color:#c8dcd8;transition:.2s;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#7fe0cf;}
+.footer-bottom{
+  margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8fada8;
+}
+.back-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(15,122,108,.35);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;z-index:70;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#12332e;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid,.story-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;box-shadow:var(--shadow);}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem;}
+  .main-nav a{padding:.7em 1em;border-radius:12px;}
+  .header-cta .btn-ghost{display:none;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .news-tools{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="51社区官网首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      51社区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#value">平台价值</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#services">便民服务</a></li>
+        <li><a href="#how">参与方式</a></li>
+        <li><a href="#story">邻里故事</a></li>
+        <li><a href="#voices">居民心声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="#news">浏览资讯</a>
+      <a class="btn btn-primary" href="#how">加入社区</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">本地生活互助平台</span>
+        <h1>51社区，让<em>邻里</em>之间重新有温度</h1>
+        <p class="hero-lead">51社区官网首页汇集社区资讯、便民服务、活动报名与二手置换。我们相信，熟悉楼道的邻居、随手可及的帮助、看得见的社区更新，才是城市生活真正的底色。在这里，每一次发布与回应，都在把陌生人变成邻居。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看便民服务</a>
+          <a class="btn btn-ghost" href="#story">阅读邻里故事</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>268</b><span>已入驻社区</span></div>
+          <div class="stat"><b>41.6万</b><span>注册居民用户</span></div>
+          <div class="stat"><b>1.9万</b><span>累计互助次数</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80" alt="51社区居民在小区花园中交流与活动的场景" loading="lazy" width="900" height="675">
+        <div class="hero-badge"><i aria-hidden="true"></i>本周新增互助需求 312 条</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台价值</span>
+        <h2>为什么居民愿意把日常交给 51社区</h2>
+        <p>我们把社区里分散的信息重新整理成可以信任、可以直接行动的入口，让找服务、找同伴、找答案都不再绕远路。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">讯</div>
+          <h3>社区资讯及时触达</h3>
+          <p>停水停电、道路施工、疫苗信息、物业公告，51社区统一整理并推送到本社区首页，避免居民在多个群聊中反复翻找。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">邻</div>
+          <h3>邻里互助真实可核</h3>
+          <p>每一次求助与回应都绑定楼栋与用户身份，51社区通过实名校验与信用记录，让借一把梯子、帮取一次快递都变得简单放心。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">便</div>
+          <h3>便民服务就近匹配</h3>
+          <p>家政、维修、开锁、宠物寄养等高频服务按距离与口碑排序，51社区只展示已在社区登记的服务者，价格与工时提前透明。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">聚</div>
+          <h3>社区活动线下相聚</h3>
+          <p>亲子运动会、旧物市集、老年手机课堂、夜间读书会，51社区提供报名与签到工具，让一场活动从发起走到落地。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">社区资讯</span>
+        <h2>本周社区资讯与邻里动态</h2>
+        <p>试试搜索关键词，或点击标签筛选你关心的内容。每一条资讯都来自社区一线，经过编辑核对后发布。</p>
+      </div>
+      <div class="news-tools">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索社区资讯</label>
+          <input id="searchInput" type="search" placeholder="搜索：停水、活动、旧物市集……" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filters" role="group" aria-label="资讯标签筛选">
+          <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="公告" aria-pressed="false">公告</button>
+          <button class="chip" data-filter="活动" aria-pressed="false">活动</button>
+          <button class="chip" data-filter="互助" aria-pressed="false">互助</button>
+          <button class="chip" data-filter="公益" aria-pressed="false">公益</button>
+        </div>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-tag="公告" data-title="供水管网检修 分时段停水安排">
+          <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=700&q=80" alt="社区公告栏上的停水通知与检修说明" loading="lazy" width="700" height="438">
+          <div class="news-body">
+            <span class="news-tag">公告</span>
+            <h3>供水管网检修，分时段停水安排</h3>
+            <p>东区三至六号楼将于本周四上午进行管网检修，51社区已同步更新各时段供水安排与应急取水点位置。</p>
+            <div class="news-meta">
+              <span>12月3日</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="活动" data-title="冬季旧物市集 周末开市">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=80" alt="51社区冬季旧物市集上的手作摊位与居民" loading="lazy" width="700" height="438">
+          <div class="news-body">
+            <span class="news-tag">活动</span>
+            <h3>冬季旧物市集，周末在中心广场开市</h3>
+            <p>40个居民摊位已确认，涵盖图书、玩具、绿植与手作。51社区开放线上摊主报名，另有志愿者岗位可预约。</p>
+            <div class="news-meta">
+              <span>12月2日</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">206</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="互助" data-title="独居老人取药帮扶 志愿者招募">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=80" alt="志愿者在社区楼栋为老年居民提供取药帮扶服务" loading="lazy" width="700" height="438">
+          <div class="news-body">
+            <span class="news-tag">互助</span>
+            <h3>独居老人取药帮扶，面向邻里招募志愿者</h3>
+            <p>每周两次代取药需求集中在十二号楼与十五号楼，51社区开通了排班表，居民可选择可参与的时间段。</p>
+            <div class="news-meta">
+              <span>12月1日</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">174</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="公益" data-title="旧衣回收点新增两处">
+          <img src="https://images.unsplash.com/photo-1558403194-611308249627?auto=format&fit=crop&w=700&q=80" alt="社区居民把旧衣整理后投入回收箱的公益场景" loading="lazy" width="700" height="438">
+          <div class="news-body">
+            <span class="news-tag">公益</span>
+            <h3>旧衣回收点新增两处，捐赠流程更清晰</h3>
+            <p>新增点位位于西门口与地下车库入口。51社区提供衣物分类小贴士，帮助居民在投放前做好整理，提高回收效率。</p>
+            <div class="news-meta">
+              <span>11月30日</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">93</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="活动" data-title="老年智能手机课堂 第三期开课">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="51社区老年智能手机课堂上居民学习扫码与挂号操作" loading="lazy" width="700" height="438">
+          <div class="news-body">
+            <span class="news-tag">活动</span>
+            <h3>老年智能手机课堂第三期开课，内容升级</h3>
+            <p>本期增加线上挂号、打车与防诈骗识别三个专题，51社区同步提供纸质讲义，方便居民课后练习。</p>
+            <div class="news-meta">
+              <span>11月29日</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">147</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="公告" data-title="电梯年检 请错峰出行">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=700&q=80" alt="社区楼栋电梯年检期间张贴的错峰出行提示" loading="lazy" width="700" height="438">
+          <div class="news-body">
+            <span class="news-tag">公告</span>
+            <h3>电梯年检，建议居民错峰出行</h3>
+            <p>二号楼电梯年检预计持续四小时，51社区已协调物业开放临时通道，并为行动不便的居民提供协助搬运安排。</p>
+            <div class="news-meta">
+              <span>11月28日</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">61</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的社区资讯，试试更换关键词，或点击“全部”查看所有内容。</p>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">便民服务</span>
+        <h2>日常小事，交给熟悉社区的邻居</h2>
+        <p>51社区把高频服务按场景归类，服务者均已在社区登记，报价与工时提前展示，减少沟通成本。</p>
+      </div>
+      <div class="service-list">
+        <article class="service-item">
+          <h3><span class="dot" aria-hidden="true"></span>家电与管道维修</h3>
+          <p>空调清洗、水龙头更换、下水疏通，半小时内可上门，费用按项目明码标注。</p>
+        </article>
+        <article class="service-item">
+          <h3><span class="dot" aria-hidden="true"></span>保洁与收纳整理</h3>
+          <p>深度保洁、换季收纳、搬家前后清理，支持按次或按套餐预约，可指定时间上门。</p>
+        </article>
+        <article class="service-item">
+          <h3><span class="dot" aria-hidden="true"></span>宠物照看与遛狗</h3>
+          <p>短期寄养、上门喂食、定时遛狗，服务者在社区内有真实评价记录，可查看往期反馈。</p>
+        </article>
+        <article class="service-item">
+          <h3><span class="dot" aria-hidden="true"></span>旧物置换与回收</h3>
+          <p>家具、书籍、玩具、闲置家电在本社区内优先流转，51社区提供发布模板与免费估价参考。</p>
+        </article>
+        <article class="service-item">
+          <h3><span class="dot" aria-hidden="true"></span>老人陪诊与跑腿</h3>
+          <p>陪同就医、代取报告、代买日用品，按小时计费，家属可实时查看服务进度。</p>
+        </article>
+        <article class="service-item">
+          <h3><span class="dot" aria-hidden="true"></span>孩子课后接送</h3>
+          <p>放学接送、临时看护、作业陪伴，优先匹配同楼道家庭，减少陌生人来往。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">参与方式</span>
+        <h2>四步加入 51社区，把邻里关系用起来</h2>
+        <p>不需要复杂设置，加入后可先浏览、再参与，所有操作都可以随时调整或关闭。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择所属社区</h3>
+          <p>按小区名称或地图定位找到自己的社区，确认楼栋信息后即可进入社区首页。</p>
+        </article>
+        <article class="step">
+          <h3>填写楼栋与门牌</h3>
+          <p>仅用于社区内部身份核验与互助匹配，对外展示时只显示楼栋号，不公开门牌。</p>
+        </article>
+        <article class="step">
+          <h3>关注常看的栏目</h3>
+          <p>订阅公告、活动、互助或公益栏目，51社区只推送你勾选的内容，减少打扰。</p>
+        </article>
+        <article class="step">
+          <h3>发布第一条需求</h3>
+          <p>写清时间、地点与具体事项，系统会自动推荐附近可提供帮助的居民与服务者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <div class="container story-grid">
+      <img src="https://images.unsplash.com/photo-1595841696677-6489ff3f8cd1?auto=format&fit=crop&w=900&q=80" alt="51社区居民在楼道口一起修理自行车并交谈的邻里场景" loading="lazy" width="900" height="720">
+      <div>
+        <span class="eyebrow">邻里故事</span>
+        <h2>三号楼的车棚，从“没人管”到“一起修”</h2>
+        <p>三号楼的车棚漏雨已有两年，居民各自把车挪到楼道里，越堆越挤。今年秋天，几位居民在 51社区发了一条求助帖，半天内收到十九条回应，有人会修排水槽，有人家有旧瓦片，还有人愿意提供工具。</p>
+        <p>帖子在 51社区首页停留三天后，物业也加入进来，补上了防水层。车棚修好后，楼里的居民顺手在社区广场认领了一块花坛，从“要不要管”变成了“我们管”。</p>
+        <ul class="story-list">
+          <li>51社区将同类求助自动汇总，方便物业一次性响应</li>
+          <li>参与互助的居民获得社区信用值，可用于优先预约服务</li>
+          <li>后续维护排班在社区首页公示，人人可查看</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">居民心声</span>
+        <h2>他们这样使用 51社区</h2>
+        <p>来自不同年龄、不同楼栋的居民，把 51社区用成了各自的日常工具。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <p>“孩子放学没人接的那段时间，最怕临时找不着人。现在同楼道有两户家庭和我互相搭手，51社区上直接约时间，比在群里喊方便多了。”</p>
+          <div class="voice-user">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="51社区用户李女士的头像" loading="lazy" width="120" height="120">
+            <div><b>李女士</b><span>二栋居民 · 使用两年</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“退休后最想找点事做。我在 51社区上认领了每周两次的取药帮扶，认识了六个老邻居，比在楼下坐着强。”</p>
+          <div class="voice-user">
+            <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=120&q=80" alt="51社区用户周先生的头像" loading="lazy" width="120" height="120">
+            <div><b>周先生</b><span>十二栋居民 · 志愿者</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“做家电维修十年，以前靠熟人介绍，现在在 51社区登记后每天能接到两三单，回头客也多了，评价都摆在明面上。”</p>
+          <div class="voice-user">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="51社区登记服务者陈师傅的头像" loading="lazy" width="120" height="120">
+            <div><b>陈师傅</b><span>社区服务者 · 家电维修</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 51社区的常见疑问</h2>
+        <p>点击问题即可展开查看答案，如仍未解决，可到社区首页留言，我们会在工作日内回复。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51社区是否收费？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>居民注册、浏览资讯、发布互助信息均不收费。少数增值服务（如加急预约、专业服务商置顶）会明确标注价格，不勾选则不产生费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我的个人信息会被公开吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>门牌号与联系方式仅用于社区内部核验和必要的互助联络，对外展示只保留楼栋与昵称。你可以在设置中关闭陌生人联系权限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">邻居家的噪音问题能在平台上反映吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。51社区提供邻里协商入口，建议先以匿名方式发起沟通，若协商无果可一键转交物业或社区居委会跟进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">服务者的资质如何核验？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>服务者需提交身份信息与相关从业证明，部分项目需通过社区实地走访。居民可在服务者主页查看历史评价与履约记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">社区活动报名后可以取消吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>活动开始前 24 小时可在“我的报名”中取消，名额将自动释放给候补居民；临时无法到场也可转交他人参加。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container cta-inner">
+      <div>
+        <h2>把 51社区添加到你的手机首页</h2>
+        <p>每天花两分钟，看看楼里的新消息、本周的活动，以及有没有邻居正好需要你的一双手。</p>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="copyLink" type="button">复制首页链接</button>
+        <a class="btn btn-ghost" href="#top">回到顶部</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>51社区</h3>
+        <p>面向城市居民的本地生活互助平台，提供社区资讯、便民服务、活动报名与二手置换，让邻里之间的关系重新被看见、被使用。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#value">平台价值</a></li>
+          <li><a href="#news">社区资讯</a></li>
+          <li><a href="#services">便民服务</a></li>
+          <li><a href="#how">参与方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>居民服务</h3>
+        <ul>
+          <li><a href="#story">邻里故事</a></li>
+          <li><a href="#voices">居民心声</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">资讯筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#top">社区合作咨询</a></li>
+          <li><a href="#top">服务者入驻</a></li>
+          <li><a href="#top">意见与建议</a></li>
+          <li><a href="#top">内容纠错反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51社区官网首页 · 本地生活互助平台</span>
+      <span>让邻里之间的距离，从一次求助开始缩短</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 资讯筛选 + 搜索 */
+  var grid = document.getElementById('newsGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === '全部') || (tag === currentFilter);
+      var matchQuery = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞状态与计数 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = pressed ? n - 1 : n + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.querySelector('span').style.transform = 'scale(1.3)';
+      setTimeout(function(){ btn.querySelector('span').style.transform = ''; }, 180);
+      showToast(pressed ? '已取消点赞' : '感谢你的支持，已点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('首页链接已复制，去分享给邻居吧');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('首页链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+})();
+</script>
+</body>
+</html>

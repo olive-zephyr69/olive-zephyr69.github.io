@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原神ntr小说_原神同人剧情长文_提瓦特沉浸式阅读</title>
+<meta name="description" content="原神ntr小说主题阅读站，汇集提瓦特同人剧情长文、角色深度解析与读者点评，支持标签筛选、收藏与互动阅读体验。">
+<meta name="keywords" content="原神ntr小说,原神同人剧情长文,提瓦特同人阅读">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="原神ntr小说_原神同人剧情长文_提瓦特沉浸式阅读">
+<meta property="og:description" content="原神ntr小说主题阅读站，汇集提瓦特同人剧情长文、角色深度解析与读者点评。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a4a'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%23f2c14e' font-family='serif'%3E%E5%8E%9F%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#141c33;
+  --ink-2:#2a3455;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --brand:#2f4fa8;
+  --brand-2:#5b7ce0;
+  --gold:#c8952b;
+  --gold-soft:#f6e3b4;
+  --line:#d8deee;
+  --muted:#5b6480;
+  --ok:#1f8a63;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,28,51,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(91,124,224,.16), transparent 60%),
+    radial-gradient(900px 500px at 5% 10%, rgba(246,227,180,.35), transparent 55%),
+    var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:"Noto Serif SC","Songti SC",Georgia,serif;line-height:1.3;letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .6rem}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);margin:0 0 .4rem}
+p{margin:0 0 1rem}
+.section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+.section-head p{color:var(--muted);margin:0;max-width:60ch}
+.kicker{display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;font-weight:700;margin-bottom:.4rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(10px);background:rgba(244,246,251,.86);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:"Noto Serif SC",serif;font-weight:800;font-size:1.15rem;color:var(--ink);white-space:nowrap}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--ink),var(--brand));color:var(--gold-soft);display:grid;place-items:center;font-size:.95rem}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500}
+.nav a:hover,.nav a:focus-visible{background:rgba(47,79,168,.1);text-decoration:none}
+.nav-toggle{display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.28rem .5rem .28rem .8rem}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;padding:.25rem 0;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.85rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--ink)}
+
+/* hero */
+.hero{padding:clamp(2rem,5vw,3.4rem) 0 clamp(1.6rem,4vw,2.6rem)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,3rem);margin:0 0 .8rem}
+.hero h1 span{color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,1.35vw,1.1rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.7rem 1.25rem;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(47,79,168,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.6)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{position:absolute;inset:auto 0 0 0;padding:1rem 1.1rem;background:linear-gradient(to top,rgba(20,28,51,.86),transparent);color:#eef2ff;font-size:.85rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.95rem 1rem;text-align:center}
+.stat b{display:block;font-family:"Noto Serif SC",serif;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* filters */
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.tag{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.35rem .9rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filter-status{font-size:.85rem;color:var(--muted);margin-bottom:.8rem}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card .chip{position:absolute;top:.7rem;left:.7rem;background:rgba(20,28,51,.82);color:var(--gold-soft);font-size:.75rem;padding:.2rem .6rem;border-radius:999px}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0}
+.card-meta{display:flex;gap:.9rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.act{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fbfcff;border-radius:9px;padding:.35rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.18s}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act[aria-pressed="true"]{background:var(--gold-soft);border-color:var(--gold);color:#6b4b06}
+.card.hidden{display:none}
+
+/* article / feature */
+.two-col{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start}
+.prose{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(1.2rem,3vw,2rem)}
+.prose h3{margin-top:1.6rem}
+.prose h3:first-child{margin-top:0}
+.prose ul{padding-left:1.2rem;color:var(--ink-2)}
+.prose li{margin-bottom:.4rem}
+.prose blockquote{margin:1.2rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--brand-2);background:#f3f6ff;border-radius:0 12px 12px 0;color:var(--ink-2);font-size:.95rem}
+
+.side-panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.2rem;position:sticky;top:84px}
+.side-panel h3{font-size:1.05rem}
+.side-list{list-style:none;margin:0;padding:0}
+.side-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.side-list li:last-child{border-bottom:0}
+.side-list a{font-weight:600}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .ico{color:var(--brand);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* comments */
+.comment{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;margin-bottom:.7rem}
+.comment .who{display:flex;gap:.6rem;align-items:center;font-size:.85rem;color:var(--muted)}
+.comment .who b{color:var(--ink)}
+.comment p{font-size:.92rem;margin:.5rem 0 0;color:var(--ink-2)}
+.reply-box{display:none;margin-top:.7rem;gap:.5rem}
+.reply-box.show{display:flex;flex-wrap:wrap}
+.reply-box input{flex:1 1 200px;border:1px solid var(--line);border-radius:9px;padding:.5rem .7rem;font:inherit;font-size:.88rem}
+
+/* footer */
+.site-footer{background:var(--ink);color:#c9d2ee;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-family:"Noto Serif SC",serif;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#c9d2ee}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9aa6c8}
+
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .side-panel{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;margin-left:auto}
+  .nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--card);border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;gap:.2rem;display:none;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .7rem;border-radius:9px}
+  .search-box{width:100%;margin-top:.5rem}
+  .search-box input{width:100%}
+  .bar{flex-wrap:wrap}
+  .footer-grid{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"原神ntr小说",
+  "url":"https://example.com/yuan-shen-ntr-xiaoshuo/",
+  "description":"原神ntr小说主题阅读站，汇集提瓦特同人剧情长文、角色深度解析与读者点评。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/yuan-shen-ntr-xiaoshuo/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="原神ntr小说 首页">
+      <span class="mark" aria-hidden="true">原</span>原神ntr小说
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#selection">精选书单</a>
+      <a href="#analysis">剧情解析</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#voices">读者声音</a>
+      <a href="#faq">常见问答</a>
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索篇名或角色" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Teyvat Story Archive</span>
+        <h1 id="heroTitle">原神<span>ntr小说</span>，把提瓦特的抉择写得更有重量</h1>
+        <p class="lead">这里以「原神ntr小说」为核心，收录围绕提瓦特人物关系展开的长篇同人剧情。每一篇都从人物立场、情感裂隙与命运代价入手，让戏剧冲突落在可信的动机上，而不是停留在标签本身。你可以按角色、篇幅与题材筛选，收藏喜欢的篇目，再慢慢读完那些被反复推敲的章节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">浏览精选书单</a>
+          <a class="btn btn-ghost" href="#guide">阅读前的准备</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>186</b><span>已收录长篇</span></div>
+          <div class="stat"><b>42</b><span>深度剧情解析</span></div>
+          <div class="stat"><b>7</b><span>热门角色线</span></div>
+          <div class="stat"><b>每周</b><span>编辑更新节奏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="夜色下的群山与星轨，象征提瓦特世界的旅途与抉择">
+        <figcaption>提瓦特的世界观足够辽阔，才装得下原神ntr小说里那些无法回头的选择。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SELECTION -->
+  <section class="section" id="selection" aria-labelledby="selTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Curated List</span>
+          <h2 id="selTitle">精选原神ntr小说书单</h2>
+          <p>按角色线、篇幅与阅读强度整理，每篇附有内容提示与推荐理由，方便你判断是否契合当下的阅读状态。</p>
+        </div>
+      </div>
+
+      <div class="tags" id="tagBar" role="group" aria-label="题材标签筛选">
+        <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="蒙德" aria-pressed="false">蒙德</button>
+        <button class="tag" data-tag="璃月" aria-pressed="false">璃月</button>
+        <button class="tag" data-tag="稻妻" aria-pressed="false">稻妻</button>
+        <button class="tag" data-tag="长篇" aria-pressed="false">长篇</button>
+        <button class="tag" data-tag="群像" aria-pressed="false">群像</button>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示 6 篇精选内容。</p>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-tags="蒙德 长篇">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="晨雾弥漫的绿色山峦，对应蒙德自由之城的气息">
+            <span class="chip">蒙德线</span>
+          </figure>
+          <div class="card-body">
+            <h3>《风起时谁先回头》</h3>
+            <p>自由之城的承诺与责任彼此拉扯，故事从一次失控的委托开始，把人物推向立场分岔的路口。</p>
+            <div class="card-meta"><span>长篇 · 12 章</span><span>连载中</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="237">♡ 点赞 <b>237</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="璃月 长篇 群像">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70" alt="灯火通明的石阶古街，对应璃月港的商港夜景">
+            <span class="chip">璃月线</span>
+          </figure>
+          <div class="card-body">
+            <h3>《契约之外的那一页》</h3>
+            <p>契约铺满整座港口，却总有条款写不到人心。群像叙事把商港的秩序与私心一起摊开来讲。</p>
+            <div class="card-meta"><span>长篇 · 18 章</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="412">♡ 点赞 <b>412</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="稻妻 长篇">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=70" alt="雨中的日式木结构与石灯笼，对应稻妻的静默氛围">
+            <span class="chip">稻妻线</span>
+          </figure>
+          <div class="card-body">
+            <h3>《雷雨之后的第一封信》</h3>
+            <p>以书信体交错推进，把两个人各自的沉默叠成一封迟到的回信，情感转折克制而锋利。</p>
+            <div class="card-meta"><span>长篇 · 14 章</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="356">♡ 点赞 <b>356</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="蒙德 群像">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=70" alt="黄昏时分的开阔原野，对应蒙德的风与远行">
+            <span class="chip">群像</span>
+          </figure>
+          <div class="card-body">
+            <h3>《风车转动的三十日》</h3>
+            <p>三十个日夜的切片结构，让同一场变故在不同人眼中呈现完全不同的重量，适合慢读。</p>
+            <div class="card-meta"><span>中篇 · 30 节</span><span>连载中</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="188">♡ 点赞 <b>188</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="璃月 长篇">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="临水而建的夜色城市，对应璃月港的码头与灯影">
+            <span class="chip">商港线</span>
+          </figure>
+          <div class="card-body">
+            <h3>《灯影里的第三次谈判》</h3>
+            <p>把情感困局放进谈判桌，人物每一次让步都带着筹码，张力来自信息差而非情绪宣泄。</p>
+            <div class="card-meta"><span>长篇 · 16 章</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="301">♡ 点赞 <b>301</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="稻妻 群像 长篇">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=70" alt="樱花与石板小径，对应稻妻城池的静谧与暗涌">
+            <span class="chip">静默线</span>
+          </figure>
+          <div class="card-body">
+            <h3>《无人应答的第七夜》</h3>
+            <p>以悬疑节奏写关系破裂，谜面在人物记忆里，谜底落在一次没有说出口的道歉上。</p>
+            <div class="card-meta"><span>长篇 · 20 章</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="469">♡ 点赞 <b>469</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section class="section" id="analysis" aria-labelledby="anaTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Deep Reading</span>
+          <h2 id="anaTitle">为什么原神ntr小说值得认真读</h2>
+          <p>同人写作的价值不在于翻拍设定，而在于把原作留下的空隙重新填满，让人物在极端处境里显出骨相。</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <h3>一、人物关系的张力来自真实的取舍</h3>
+          <p>提瓦特的世界观里，每个角色都背着各自的身份：骑士、商队领袖、神职者、流浪者。身份决定了他能做什么、不能做什么，也决定了他在情感冲突中必然要付出代价。原神ntr小说之所以动人，恰恰是因为它把这种代价写了出来——不是谁赢了，而是谁在某个瞬间选择了沉默，谁在那个瞬间没有回头。</p>
+          <p>当你把「抉择」而不是「设定」放在叙事中心，故事就有了自洽的推动力。读者记住的往往不是某个转折有多意外，而是转折之后人物还剩下什么。</p>
+
+          <h3>二、地域设定是情感的气候</h3>
+          <p>蒙德的风象征自由，但自由也意味着可以离开；璃月的契约象征秩序，但契约无法约定人心；稻妻的静默象征克制，而克制本身就会积累压抑。这些地域气质不是背景板，而是情感冲突的放大器。会写作的作者，往往先想清楚故事发生在哪座城，再想清楚人物会用什么方式说出口，或者说不出口。</p>
+          <blockquote>好的同人长文，读完之后你很难只记住一个情节，你会记住那个人在雨里站了多久。</blockquote>
+
+          <h3>三、篇幅决定了情感的重量</h3>
+          <p>短篇可以制造冲击，长篇才能让错位真正成立。一个人物要在多次交互中反复暴露自己的软弱与坚持，读者才会相信他的选择不是情节需要的结果。所以我们在原神ntr小说书单里，优先收录十二万字与十章以上的作品，让转折有铺垫，让克制有余味。</p>
+          <ul>
+            <li>先给人物立场，再给事件压力，最后给出代价。</li>
+            <li>把关键冲突放在日常细节里，而不是只放在高潮段落。</li>
+            <li>给每个配角独立的动机，避免他们沦为功能性的旁观者。</li>
+            <li>结尾不必和解，但要给出清楚的余波。</li>
+          </ul>
+
+          <h3>四、阅读提示与内容标注同样重要</h3>
+          <p>我们坚持在每篇内容前标注题材、篇幅与情绪强度，并保留角色线与地域标签。这样做的目的不是限制阅读，而是让读者可以按自己的状态选择入口。对原神ntr小说这类题材，清晰的内容提示是对读者和作者双向的尊重。</p>
+        </div>
+        <aside class="side-panel" aria-labelledby="sideTitle">
+          <h3 id="sideTitle">本页关键词速览</h3>
+          <ul class="side-list">
+            <li><a href="#selection">原神ntr小说精选书单</a><br><span style="font-size:.82rem;color:var(--muted)">按地域与篇幅筛选</span></li>
+            <li><a href="#guide">原神同人剧情长文阅读指南</a><br><span style="font-size:.82rem;color:var(--muted)">从哪本开始读</span></li>
+            <li><a href="#voices">提瓦特同人阅读读者点评</a><br><span style="font-size:.82rem;color:var(--muted)">真实阅读反馈</span></li>
+            <li><a href="#faq">常见问答与规范说明</a><br><span style="font-size:.82rem;color:var(--muted)">内容提示与投稿</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Reading Guide</span>
+          <h2 id="guideTitle">原神同人剧情长文阅读指南</h2>
+          <p>如果你刚接触这类题材，可以先从这里建立阅读秩序：选入口、看标注、找节奏、再决定收藏。</p>
+        </div>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=70" alt="摊开的书页与暖光台灯，对应长文阅读的安静场景"><span class="chip">第一步</span></figure>
+          <div class="card-body">
+            <h3>先选地域，再选人物</h3>
+            <p>地域决定故事的气候。锁定蒙德、璃月或稻妻中的一座城，人物的行为逻辑会更容易被理解，阅读阻力也会明显下降。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="窗边阅读的人物侧影，对应沉浸式阅读状态"><span class="chip">第二步</span></figure>
+          <div class="card-body">
+            <h3>看标注，判断情绪强度</h3>
+            <p>每篇都标注了篇幅与情绪强度。状态疲惫时选轻量的群像切片，状态充裕时再进入长篇的情感主线。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=70" alt="图书馆书架与整齐排列的书脊，对应系统化阅读"><span class="chip">第三步</span></figure>
+          <div class="card-body">
+            <h3>一次只追一条线</h3>
+            <p>同时开太多篇会稀释感受。建议一次只追一条角色线，读完再收藏新的，这样转折的分量才不会被冲淡。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="笔记本与钢笔记录阅读笔记，对应读者留痕"><span class="chip">第四步</span></figure>
+          <div class="card-body">
+            <h3>留下你的判断</h3>
+            <p>读到转折处，记下你当时的立场。等读完再回看，往往会发现人物最动人的地方正是他犹豫的那几秒。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="section" id="voices" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Reader Voices</span>
+          <h2 id="voiceTitle">读者点评与讨论</h2>
+          <p>来自长期读者的真实反馈，按篇目整理，可展开回复参与讨论。</p>
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="who"><b>风起云间</b><span>· 读《风起时谁先回头》</span></div>
+        <p>最打动我的是第三章那个没有回答的问题。作者没有把人物写成必须选边的棋子，而是让他们各自承担沉默的后果，这一点比任何激烈场面都更有力量。</p>
+        <div class="card-actions">
+          <button class="act reply-btn" type="button" data-target="rb1">💬 展开回复</button>
+          <button class="act like" type="button" data-count="64">♡ 点赞 <b>64</b></button>
+        </div>
+        <div class="reply-box" id="rb1">
+          <input type="text" placeholder="写下你的回复…">
+          <button class="btn btn-primary" type="button" onclick="showToast('回复已提交，感谢你的讨论')">提交</button>
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="who"><b>石阶灯影</b><span>· 读《契约之外的那一页》</span></div>
+        <p>群像写得好，是因为每个配角都有自己的算盘。谈判那条线把信息差用得很克制，读起来像是真的在旁观一场僵持，而不是看作者替人物做决定。</p>
+        <div class="card-actions">
+          <button class="act reply-btn" type="button" data-target="rb2">💬 展开回复</button>
+          <button class="act like" type="button" data-count="91">♡ 点赞 <b>91</b></button>
+        </div>
+        <div class="reply-box" id="rb2">
+          <input type="text" placeholder="写下你的回复…">
+          <button class="btn btn-primary" type="button" onclick="showToast('回复已提交，感谢你的讨论')">提交</button>
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="who"><b>雨落雷池</b><span>· 读《雷雨之后的第一封信》</span></div>
+        <p>书信体推进很聪明。两封信之间的时间差制造了大量留白，读者自己会去想那段时间里发生了什么，这比直接写出来更耐读。</p>
+        <div class="card-actions">
+          <button class="act reply-btn" type="button" data-target="rb3">💬 展开回复</button>
+          <button class="act like" type="button" data-count="77">♡ 点赞 <b>77</b></button>
+        </div>
+        <div class="reply-box" id="rb3">
+          <input type="text" placeholder="写下你的回复…">
+          <button class="btn btn-primary" type="button" onclick="showToast('回复已提交，感谢你的讨论')">提交</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">FAQ</span>
+          <h2 id="faqTitle">常见问答</h2>
+          <p>关于内容范围、标注规范与投稿方式的说明。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">这一站专门收录原神ntr小说吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>是的。站点以原神ntr小说为核心主题，同时收录与之相关的提瓦特同人剧情长文、角色关系解析与阅读推荐，帮助读者更快找到适合自己的长篇作品。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">内容标注包含哪些信息？<span class="ico">+</span></button>
+        <div class="faq-a"><p>每篇会标注所属地域线、篇幅长度、更新状态与题材标签，并在正文前给出内容提示。你可以在书单区域用标签直接筛选，缩小范围后再决定是否阅读。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何收藏与追更？<span class="ico">+</span></button>
+        <div class="faq-a"><p>点击卡片上的收藏按钮即可切换状态，已收藏的篇目会以高亮样式显示。点赞数据会实时更新，方便你回顾自己最喜欢的章节。所有状态保存在本机浏览器中。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以投稿自己的作品吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>欢迎投稿。我们更看重人物动机是否成立、转折是否有铺垫，以及内容标注是否完整。请在投稿时附上题材标签与字数区间，编辑会在两周内给出反馈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">站内搜索支持哪些关键词？<span class="ico">+</span></button>
+        <div class="faq-a"><p>支持篇名、角色名、地域名与题材标签。输入后按回车或点击搜索按钮即可实时过滤书单；若没有匹配结果，页面会给出相应提示并建议更换关键词。</p></div>
+      </div>
+
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="copyLink">🔗 复制本页链接</button>
+        <button class="btn btn-ghost" id="submitBtn">✉ 投稿入口</button>
+        <button class="btn btn-ghost" id="shareBtn">📤 分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>原神ntr小说</h4>
+        <p style="font-size:.9rem;color:#aeb8d6">专注于提瓦特同人剧情长文的阅读与整理，强调人物立场的合理性、转折的铺垫与清晰的内容提示，让原神ntr小说这类题材拥有更成熟的阅读环境。</p>
+      </div>
+      <div>
+        <h4>导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#selection">精选书单</a></li>
+          <li><a href="#analysis">剧情解析</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材</h4>
+        <ul>
+          <li><a href="#selection">蒙德线长文</a></li>
+          <li><a href="#selection">璃月线长文</a></li>
+          <li><a href="#selection">稻妻线长文</a></li>
+          <li><a href="#selection">群像切片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <ul>
+          <li><a href="#voices">读者点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 原神ntr小说 · 提瓦特同人剧情长文阅读站</span>
+      <span>内容为同人创作整理，标注清晰，请按需阅读。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer;
+  window.showToast = function(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  };
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* tag filter */
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var status = document.getElementById('filterStatus');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(' ');
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) > -1;
+      var text = card.textContent.toLowerCase();
+      var qOk = !currentQuery || text.indexOf(currentQuery) > -1;
+      var show = tagOk && qOk;
+      card.classList.toggle('hidden', !show);
+      if (show) visible++;
+    });
+    if (visible === 0){
+      status.textContent = '没有找到匹配的内容，试试更换标签或关键词。';
+    } else {
+      status.textContent = '当前显示 ' + visible + ' 篇精选内容。';
+    }
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if (!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  /* search */
+  var input = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = input.value.trim().toLowerCase();
+    applyFilter();
+    if (currentQuery){
+      document.getElementById('selection').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  input.addEventListener('input', function(){
+    currentQuery = input.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* like & fav */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.act.like');
+    if (like){
+      var base = parseInt(like.dataset.count, 10) || 0;
+      var on = like.getAttribute('aria-pressed') === 'true';
+      var next = on ? base : base + 1;
+      like.setAttribute('aria-pressed', on ? 'false' : 'true');
+      like.innerHTML = (on ? '♡ 点赞 <b>' : '♥ 已赞 <b>') + next + '</b>';
+      return;
+    }
+    var fav = e.target.closest('.act.fav');
+    if (fav){
+      var selected = fav.getAttribute('aria-pressed') === 'true';
+      fav.setAttribute('aria-pressed', selected ? 'false' : 'true');
+      fav.textContent = selected ? '☆ 收藏' : '★ 已收藏';
+      showToast(selected ? '已取消收藏' : '已加入收藏');
+      return;
+    }
+    var reply = e.target.closest('.reply-btn');
+    if (reply){
+      var box = document.getElementById(reply.dataset.target);
+      if (box){ box.classList.toggle('show'); }
+      return;
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link / share / submit */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，可转发给同好一起读');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启，请按标注规范提交作品');
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
